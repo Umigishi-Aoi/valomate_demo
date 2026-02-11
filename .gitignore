@@ -1,0 +1,34 @@
+# 認証情報
+credentials.json
+token.json
+
+# 設定ファイル（個人情報を含む可能性がある）
+config.json
+
+# アップロード済みファイルデータベース
+uploaded_files.json
+
+# 一時ダウンロードディレクトリ
+temp_downloads/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db

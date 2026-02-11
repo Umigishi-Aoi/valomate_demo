@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  youtube-uploader:
+    build: .
+    container_name: youtube-uploader
+    volumes:
+      # 認証情報と設定ファイルをマウント
+      - ./credentials.json:/app/credentials.json:ro
+      - ./config.json:/app/config.json:ro
+      # 認証トークン（存在する場合のみマウント）
+      - ./token.json:/app/token.json
+      # プロジェクトディレクトリ全体をマウント（データ永続化）
+      - ./:/app
+    restart: unless-stopped
+    environment:
+      - TZ=Asia/Tokyo
+    # デモモードで起動する場合はコメントを解除
+    # command: python youtube_auto_uploader.py --demo

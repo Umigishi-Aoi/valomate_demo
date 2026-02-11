@@ -1,0 +1,9 @@
+{
+  "drive_folder_id": "YOUR_GOOGLE_DRIVE_FOLDER_ID_HERE",
+  "check_interval_minutes": 10,
+  "youtube_defaults": {
+    "description": "この動画はGoogleドライブから自動的にアップロードされました。\n\nThis video was automatically uploaded from Google Drive.",
+    "category": "22",
+    "privacy": "unlisted"
+  }
+}
